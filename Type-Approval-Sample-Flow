@@ -1,0 +1,143 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Wg9deU4geB8l1iD7XFLF">
+    <mxGraphModel dx="1307" dy="810" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=center;whiteSpace=wrap;html=1;fontSize=20;" value="NTA Type Approval Case Management | SDLC + Live Example" vertex="1">
+          <mxGeometry height="42" width="820" x="160" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="1. Plan Requirements" vertex="1">
+          <mxGeometry height="60" width="170" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="2. Design Screens, APIs, Data" vertex="1">
+          <mxGeometry height="60" width="190" x="260" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="3. Build Application" vertex="1">
+          <mxGeometry height="60" width="170" x="505" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="4. Test + Fix" vertex="1">
+          <mxGeometry height="60" width="150" x="725" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#E7F6EC;strokeColor=#8BCB9F;fontColor=#1B1F24;fontSize=14;" value="5. Release + Maintain" vertex="1">
+          <mxGeometry height="60" width="185" x="930" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=center;fillColor=#E7F0FF;whiteSpace=wrap;html=1;fontSize=14;" value="FRONTEND - React / Angular" vertex="1">
+          <mxGeometry height="42" width="320" x="35" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=center;fillColor=#EDF5F0;whiteSpace=wrap;html=1;fontSize=14;" value="BACKEND - .NET Web API" vertex="1">
+          <mxGeometry height="42" width="320" x="405" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="text;html=1;fontSize=17;fontStyle=1;align=center;fillColor=#F2EBFF;whiteSpace=wrap;html=1;fontSize=14;" value="DATABASE - SQL Server" vertex="1">
+          <mxGeometry height="42" width="320" x="775" y="208" as="geometry" />
+        </mxCell>
+        <mxCell id="form" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="Applicant fills type approval form&lt;br&gt;&lt;small&gt;Example: ABC Router, model R100&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="200" x="115" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="API validates fields and files&lt;br&gt;&lt;small&gt;POST /api/cases&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="200" x="485" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;whiteSpace=wrap;html=1;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;fontSize=14;" value="Save case and document metadata&lt;br&gt;&lt;small&gt;Cases / Documents / Status&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="200" x="855" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="review" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="NTA officer opens review screen&lt;br&gt;&lt;small&gt;Pending review queue&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="200" x="115" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;fontSize=14;" value="Check technical reports, conformity&lt;br&gt;&lt;small&gt;Authorize reviewer actions&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="200" x="485" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="history" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;whiteSpace=wrap;html=1;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontColor=#1B1F24;fontSize=14;" value="Store decisions + audit trail&lt;br&gt;&lt;small&gt;StatusHistory / Reviews&lt;/small&gt;" vertex="1">
+          <mxGeometry height="75" width="200" x="855" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF6E0;strokeColor=#E8C36A;fontColor=#1B1F24;fontSize=14;" value="Meets Requirements?" vertex="1">
+          <mxGeometry height="95" width="185" x="490" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="changes" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDECEC;strokeColor=#EBA3A3;fontColor=#1B1F24;fontSize=14;" value="Request More Information&lt;br&gt;&lt;small&gt;Applicant resubmits&lt;/small&gt;" vertex="1">
+          <mxGeometry height="70" width="200" x="115" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="approved" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#E7F6EC;strokeColor=#8BCB9F;fontColor=#1B1F24;fontSize=14;" value="Approve + Generate Certificate&lt;br&gt;&lt;small&gt;Authorized officer only&lt;/small&gt;" vertex="1">
+          <mxGeometry height="70" width="210" x="855" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;fontSize=13;align=center;whiteSpace=wrap;html=1;fontSize=14;" value="Example workflow only; official requirements depend on applicable NTA TAP-04 rules." vertex="1">
+          <mxGeometry height="35" width="760" x="220" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="p1" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="p2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="p2" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="p3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="p3" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="p4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="p4" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="p5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="form" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="api" value="Submit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="db" value="Insert">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="db" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="review" value="Case created">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="955" y="413" />
+              <mxPoint x="400" y="413" />
+              <mxPoint x="400" y="474" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="review" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="rules" value="Review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="rules" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;verticalAlign=bottom;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="history" value="Update">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="history" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="decision" value="Decision">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="955" y="573" />
+              <mxPoint x="765" y="573" />
+              <mxPoint x="765" y="641" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="decision" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5789473684210527;entryX=0;entryY=0.5;" target="approved" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="decision" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;exitX=0;exitY=0.5789473684210527;entryX=1;entryY=0.5;" target="changes" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="changes" style="edgeStyle=orthogonalEdgeStyle;html=1;rounded=0;endArrow=classic;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;libavoidRouting=1;orthogonalLoop=1;jettySize=auto;" target="form" value="Resubmit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="91" y="655" />
+              <mxPoint x="91" y="338" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
